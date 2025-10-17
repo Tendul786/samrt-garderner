@@ -1,0 +1,155 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  background: #ffffff;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #2b7a0b;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #607860;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+input, select, button {
+  padding: 10px;
+  border: 1px solid #cbd5c0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  background: #2b7a0b;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #256509;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  background: #2b7a0b;
+  border: 1px solid #cbd5c0;
+  border-radius: 8px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.filters button:hover {
+  background: #000000;
+}
+
+.plant-list {
+  display: grid;
+  gap: 15px;
+}
+
+.plant-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7fff1;
+  border: 1px solid #d8e8c9;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.plant-card.overdue {
+  border: 2px solid #ff6b6b;
+  background: #ffecec;
+}
+
+.plant-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.plant-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Watered Today */
+.badge {
+  background: #2b7a0b;
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Action buttons */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.quick-water {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: 0.2s;
+}
+
+.quick-water:hover {
+  background: #3e8e41;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #d9534f;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  color: #b52b2b;
+}
